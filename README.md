@@ -14,7 +14,7 @@ A RESTful API for managing private equity funds, investors, and investments buil
 
    ```bash
    https://github.com/kspecie/fundManagementApp.git
-   cd titanBayTask
+   cd task
    ```
 
 2. **Create environment file and update password**
@@ -44,7 +44,7 @@ A RESTful API for managing private equity funds, investors, and investments buil
 
    ```bash
    https://github.com/kspecie/fundManagementApp.git
-   cd titanBayTask
+   cd task
    ```
 
 2. **Create environment file**
@@ -61,15 +61,15 @@ A RESTful API for managing private equity funds, investors, and investments buil
 
 4. **Set up PostgreSQL database**
 
-   - Create a database named `titanbay_database`
+   - Create a database named `name_database`
    - Update `.env` with your database credentials (update the password) and update DB_HOST to 'localhost'. Make sure to update the DATABASE_URL too. 
 
 5. **Run database setup**
 
    ```bash
    # For local setup, run the SQL files manually:
-   psql -d titanbay_db -f src/db/schema.sql
-   psql -d titanbay_db -f src/db/seed.sql
+   psql -d task_db -f src/db/schema.sql
+   psql -d task_db -f src/db/seed.sql
    ```
 
 6. **Start the development server**
@@ -112,7 +112,7 @@ GET /api/funds
 [
   {
     "id": "550e8400-e29b-41d4-a716-446655440000",
-    "name": "Titanbay Growth Fund I",
+    "name": "Growth Fund I",
     "vintage_year": 2024,
     "target_size_usd": 250000000.64,
     "status": "Fundraising",
@@ -271,7 +271,7 @@ The application comes pre-loaded with sample data:
 
 ### Funds (5 sample funds)
 
-- Titanbay Growth Fund I (2024, Fundraising)
+- Growth Fund I (2024, Fundraising)
 - Apollo Credit Fund IV (2023, Investing)
 - Sequoia Capital Fund XVIII (2022, Closed)
 - Blackstone Real Estate Partners X (2024, Fundraising)
@@ -395,7 +395,7 @@ curl -X POST http://localhost:3000/api/funds \
 curl http://localhost:3000/api/funds/550e8400-e29b-41d4-a716-446655440000/investments
 ```
 
-### Using Postman/Insomnia
+### Using Postman
 
 Import the API endpoints using the base URL: `http://localhost:3000/api`
 
